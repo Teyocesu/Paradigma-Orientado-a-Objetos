@@ -4,6 +4,6 @@ Repositorio para las prácticas y ejercicios de la materia Paradigma Orientado a
 
 El material se irá organizando por práctica o unidad a medida que se incorporen nuevos ejercicios.
 
-## License
+## Licencia
 
-Distributed under the [MIT License](LICENSE).
+Distribuido bajo la [licencia MIT](LICENSE).
